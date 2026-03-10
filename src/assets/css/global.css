@@ -1,0 +1,191 @@
+/* ========================================
+   数字化眉山文化体验馆 - 全局样式
+   宋式雅致 + 山水留白 + 非遗质感
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+
+:root {
+  /* 主色调 */
+  --color-primary: #2E4057;      /* 黛青蓝 - 导航、标题 */
+  --color-secondary: #8C6239;    /* 竹木棕 - 非遗板块 */
+  --color-accent: #C0392B;       /* 东坡红 - 重要按钮 */
+  --color-bg: #F4F1EA;           /* 宣纸米白 - 页面底色 */
+  --color-bg-dark: #E8E3D9;
+  --color-text: #2C2C2C;
+  --color-text-light: #666;
+  --color-text-muted: #999;
+  --gradient-landscape: linear-gradient(135deg, #2E4057 0%, #1a4a3a 100%);
+
+  /* 字体 */
+  --font-serif: 'Noto Serif SC', '思源宋体', serif;
+  --font-sans: 'Noto Sans SC', '思源黑体', sans-serif;
+
+  /* 间距 */
+  --section-padding: 120px 0;
+  --content-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: var(--section-padding);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 16px;
+  letter-spacing: 4px;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  text-align: center;
+  margin-bottom: 60px;
+  font-family: var(--font-serif);
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: var(--color-accent);
+  margin: 24px auto 40px;
+}
+
+/* 按钮 */
+.btn-primary {
+  display: inline-block;
+  padding: 14px 40px;
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.btn-primary:hover {
+  background: #a93226;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(192, 57, 43, 0.3);
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 14px 40px;
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* 卡片通用 */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+/* 引用块 */
+.quote-block {
+  padding: 30px 40px;
+  background: rgba(46, 64, 87, 0.04);
+  border-left: 3px solid var(--color-accent);
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  margin: 30px 0;
+  font-style: italic;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 60px 0;
+  }
+  .section-title {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+  .container {
+    padding: 0 16px;
+  }
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 3px;
+}
+
+/* 页面过渡 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
